@@ -33,7 +33,7 @@ enum weapons_struct
 {
     Amount,
     Float:Strength,
-    Description[21],
+    Description[21]
 }
 
 public OnGameModeInit()
