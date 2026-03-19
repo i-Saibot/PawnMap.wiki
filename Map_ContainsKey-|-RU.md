@@ -23,12 +23,28 @@ native bool:Map_ContainsKey(PawnMap:mapid, key);
 <br></br>
 **Пример:**
 ```pawn
+
+enum inventory_struct
+{
+    ItemId,
+    Amount
+}
+
 public OnGameModeInit()
 {
 	new PawnMap:Inventory = Map_Create();
 
-	Map_SetValues(Inventory, 0/*slot 0*/, "dd", ITEM_SKIN, 24);
-	Map_SetValues(Inventory, 1/*slot 1*/, "dd", ITEM_MONEY, 1000);
+	new data[inventory_struct];
+
+    data[ItemId] = ITEM_SKIN;
+    data[Amount] = 24;
+	Map_Set(Inventory, 0/*slot 0*/, data);
+
+///////////////
+
+    data[ItemId] = ITEM_MONEY;
+    data[Amount] = 1000;
+	Map_Set(Inventory, 1/*slot 1*/, data);
 
 	// Так как мы ипользуем ключ, как слот, то мы можем проверить занят ли он
 	new slotid = 0; // Слот который мы будем проверять
@@ -43,7 +59,3 @@ public OnGameModeInit()
 	}
 }
 ```
-
-<br></br>
-### **💡 Совет**
-Всегда используйте `Map_ContainsKey` перед вызовом `Map_GetValues`, если вы не уверены на 100%, что данные существуют.
