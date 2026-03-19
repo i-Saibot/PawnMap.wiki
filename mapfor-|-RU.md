@@ -30,9 +30,8 @@ mapfor(PlayerInv, slotid)
     //Для чтения данных можно использовать static вместо new
 	static data[inventory_struct];
 
-	if (Map_Get(PlayerInv, slotid, data))
-	{
-		printf("Слот %d: Предмет ID %d в количестве %d шт.", slotid, data[ItemId], data[Amount]);
-	}
+	Map_Get(PlayerInv, slotid, data);
+
+	printf("Слот %d: Предмет ID %d в количестве %d шт.", slotid, data[ItemId], data[Amount]);
 }
 ```
