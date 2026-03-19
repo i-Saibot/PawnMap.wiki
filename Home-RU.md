@@ -11,7 +11,7 @@ Language: [English](Home) | **Русский**
 * **[Map_Set](https://github.com/i-Saibot/PawnMap/wiki/Map_SetValues-%7C-RU)** - Устанавливает набор значений для указанного ключа.
 * **[Map_Get](https://github.com/i-Saibot/PawnMap/wiki/Map_GetValues-%7C-RU)** - Извлекает все данные, хранящиеся под указанным ключом.
 * **[Map_RemoveKey](https://github.com/i-Saibot/PawnMap/wiki/Map_RemoveKey-%7C-RU)** - Удаляет указанный ключ.
-* **[Map_SafeRemoveKey](https://github.com/i-Saibot/PawnMap/wiki/Map_RemoveKey-%7C-RU)** - Безопасно удаляет указанный ключ в цикле.
+* **[Map_SafeRemoveKey](https://github.com/i-Saibot/PawnMap/wiki/Map_SafeRemoveKey%7C-RU)** - Безопасно удаляет указанный ключ в цикле.
 * **[Map_RenameKey](https://github.com/i-Saibot/PawnMap/wiki/Map_RenameKey-%7C-RU)** - Изменяет идентификатор существующего ключа на новый.
 * **[Map_Swap](https://github.com/i-Saibot/PawnMap/wiki/Map_SwapKeys-%7C-RU)** - Меняет местами данные двух указанных ключей.
 * **[Map_ContainsKey](https://github.com/i-Saibot/PawnMap/wiki/Map_ContainsKey-%7C-RU)** - Проверяет наличие указанного ключа в мапе.
