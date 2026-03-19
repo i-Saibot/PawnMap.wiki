@@ -22,7 +22,6 @@ native bool:Map_Get(PawnMap:mapid, key, const AnyTag:data_array[], size = sizeof
 | `bool` | `false` | Ошибка (невалидный mapid, ключ не найден). |
 
 <br> ⚠️ Название для enum всегда должно начинаться с маленькой буквы.</br>
-
 <br></br>
 
 Пример:
