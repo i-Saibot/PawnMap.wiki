@@ -1,6 +1,6 @@
 <br></br>
 ```pawn
-native bool:Map_SwapKeys(PawnMap:mapid, key1, key2);
+native bool:Map_Swap(PawnMap:mapid, key1, key2);
 ```
 <br></br>
 > Меняет местами данные двух указанных ключей.
@@ -23,12 +23,28 @@ native bool:Map_SwapKeys(PawnMap:mapid, key1, key2);
 <br></br>
 **Пример:**
 ```pawn
+
+enum inventory_struct
+{
+    ItemId,
+    Amount
+}
+
 public OnGameModeInit()
 {
 	new PawnMap:Inventory = Map_Create();
 
-	Map_SetValues(Inventory, 0/*slot 0*/, "dd", ITEM_SKIN, 24);
-	Map_SetValues(Inventory, 1/*slot 1*/, "dd", ITEM_MONEY, 1000);
+    new data[inventory_struct];
+
+    data[ItemId] = ITEM_SKIN;
+    data[Amount] = 24;
+	Map_Set(Inventory, 0/*slot 0*/, data);
+
+///////////////
+
+    data[ItemId] = ITEM_MONEY;
+    data[Amount] = 1000;
+	Map_Set(Inventory, 1/*slot 1*/, data);
 
 	// Представим что вы решили поменять местами эти предметы
 
@@ -36,7 +52,7 @@ public OnGameModeInit()
 	new slot_b = 1; //Слот предмета c который вы решили поменять местами
 
 
-	if (Map_SwapKeys(Inventory, slot_a, slot_b))
+	if (Map_Swap(Inventory, slot_a, slot_b))
 	{
 		printf("Вы успешно поменяли предметы местами");
 	}
@@ -47,9 +63,5 @@ public OnGameModeInit()
 }
 ```
 <br></br>
-### **💡 Техническая справка**
-На стороне C++ это реализовано через `std::swap` для значений в хеш-таблице. 
-* Это **O(1)** операция. 
-* Неважно, насколько тяжелые данные лежат внутри (длинные строки или огромные наборы чисел) — скорость обмена будет одинаково высокой, так как физического копирования контента не происходит.
 
 **Важно:** Для успешного обмена **оба** ключа должны существовать в мапе. Если вы хотите переместить
