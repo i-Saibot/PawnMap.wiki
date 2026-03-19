@@ -23,12 +23,28 @@ native bool:Map_RenameKey(PawnMap:mapid, old_key, new_key);
 <br></br>
 **Пример:**
 ```pawn
+
+enum inventory_struct
+{
+    ItemId,
+    Amount
+}
+
 public OnGameModeInit()
 {
 	new PawnMap:Inventory = Map_Create();
 
-	Map_SetValues(Inventory, 0/*slot 0*/, "dd", ITEM_SKIN, 24);
-	Map_SetValues(Inventory, 1/*slot 1*/, "dd", ITEM_MONEY, 1000);
+    new data[inventory_struct];
+
+    data[ItemId] = ITEM_SKIN;
+    data[Amount] = 24;
+	Map_Set(Inventory, 0/*slot 0*/, data);
+
+///////////////
+
+    data[ItemId] = ITEM_MONEY;
+    data[Amount] = 1000;
+	Map_Set(Inventory, 1/*slot 1*/, data);
 
 	// Представим что у вас инвентарь на ТД и вы решили переместить предмет ITEM_SKIN в пустой слот
 	new old_slot = 0; //Слот предмета который вы выбрали
@@ -45,8 +61,3 @@ public OnGameModeInit()
 	}
 }
 ```
-<br></br>
-### **💡 Техническая справка**
-На стороне C++ эта операция выполняется максимально эффективно. Плагин не пересоздает вектор данных, а просто переносит его (`std::move`) в новую ячейку `unordered_map`, после чего удаляет старый ключ. Это гарантирует высокую скорость работы даже с очень большими наборами данных внутри ключа.
-
-**Важно:** Если `new_key` уже существует в мапе, функция вернет `false`, чтобы вы случайно не перезаписали существующие данные. Сначала удалите `new_key` через `Map_RemoveKey`, если это необходимо.
