@@ -1,59 +1,60 @@
 <br></br>
 ```pawn
-native bool:Map_GetValues(PawnMap:mapid, key, {Float, _}:...);
+native bool:Map_Get(PawnMap:mapid, key, const AnyTag:data_array[], size = sizeof(data_array));
 ```
 <br></br>
-> Извлекает все данные, хранящиеся под указанным ключом, и записывает их в переданные переменные. Порядок переменных должен строго соответствовать порядку, в котором данные были записаны через `Map_SetValues` для ключа.
+> Извлекает данные, хранящиеся под указанным ключом в мапе, и записывает их в переданный массив.
 
 <br></br>
 Параметры
 | Тип данных | Параметр | Описание |
 | :--- | :--- | :--- |
 | `PawnMap` | `mapid` | Идентификатор мапы. |
-| `int` | `key` | Уникальный ключ. |
-| `varg` | `...` | Переменные для записи. **Для каждой строки обязателен sizeof**. |
+| `int` | `key` | Целочисленный идентификатор ключа для записи данных. |
+| `array` | `data_array` | Массив (структура), в который будут записаны извлечённые данные. |
+| `int` | `size` | Размер передаваемого массива (определяется автоматически). |
 
 <br></br>
 Возвращаемое значение
 | Тип данных | Значение | Описание |
 | :--- | :--- | :--- |
-| `bool` | `true` | Данные успешно считаны и записаны в переменные. |
+| `bool` | `true` | Данные успешно с читаны и записаны в переменные. |
 | `bool` | `false` | Ошибка (невалидный mapid, ключ не найден). |
 
 <br></br>
 Пример:
 
 ```pawn
+
+enum weapons_struct
+{
+    Amount,
+    Float:Strength,
+    Description[21],
+}
+
 public OnGameModeInit()
 {
-	new PawnMap:mapid = Map_Create();
+    new PawnMap:mapid = Map_Create();
+    new keyid = 0; // Ключ для записи и чтения
 
-	// 1. Сначала записываем данные
-	
-	new keyid = 0;
-	new amount = 150;
-	new description[21] = "Огнестрельное оружие";
-	new Float:strength = 80.0;
+    // 1. Записываем данные
+    new data[weapons_struct];
 
-	Map_SetValues(mapid, keyid, "dsf", amount/*d*/, description/*s*/, strength/*f*/);
+    data[Amount] = 150;
+    data[Strength] = 80.0;
 
-	// 2. Создаем переменные для чтения
+    // Map_SetString — вспомогательная функция для работы со строками в массивах.
+    Map_SetString(data[Description], "Огнестрельное оружие");
 
-	new get_amount;
-	new Float:get_strength;
-	new get_description[21];
+    Map_Set(mapid, keyid, data);
 
-	// 3. Извлекаем данные. 
-	// ВАЖНО: Переменные должны идти в том же порядке, что и при записи!
-	// ВАЖНО: Также очень важно если мы получаем строку, то обязательно после строки нужно передать sizeof
+    // 2. Читаем данные обратно
+    // Для чтения рекомендуется static - выделяется один раз.
 
-	Map_GetValues(mapid, keyid, get_amount, get_description, sizeof(get_description)/*передаем размер*/, get_strength);
+    static read_data[weapons_struct];
 
-    printf("ID %d, Кол-во %d, Состояние %f, Описание %s", keyid, get_amount, get_strength, get_description);
+    Map_Get(mapid, keyid, read_data);
+
+    printf("ID: %d | Кол-во: %d | Состояние: %.2f | Описание: %s", keyid, read_data[Amount], read_data[Strength], read_data[Description]);
 }
-```
-
-<br></br>
-### **⚠️ СТРОГОЕ ПРАВИЛО ДЛЯ СТРОК**
-
-> Если в наборе данных присутствует строка (`string`), то в списке аргументов **сразу после переменной-строки** необходимо передать её размер, используя `sizeof`. Это необходимо для корректной работы.
