@@ -46,7 +46,6 @@ public OnGameModeInit()
 
     data[Amount] = 150;
     data[Strength] = 80.0;
-
     // Map_SetString — вспомогательная функция для работы со строками в массивах.
     Map_SetString(data[Description], "Огнестрельное оружие");
 
