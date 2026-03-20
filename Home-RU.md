@@ -13,7 +13,7 @@ Language: [English](Home) | **Русский**
 * **[Map_RemoveKey](https://github.com/i-Saibot/PawnMap/wiki/Map_RemoveKey-%7C-RU)** - Удаляет указанный ключ.
 * **[Map_SafeRemoveKey](https://github.com/i-Saibot/PawnMap/wiki/Map_SafeRemoveKey%7C-RU)** - Безопасно удаляет указанный ключ в цикле.
 * **[Map_RenameKey](https://github.com/i-Saibot/PawnMap/wiki/Map_RenameKey-%7C-RU)** - Изменяет идентификатор существующего ключа на новый.
-* **[Map_Swap](https://github.com/i-Saibot/PawnMap/wiki/Map_Swap-%7C-RU** - Меняет местами данные двух указанных ключей.
+* **[Map_Swap](https://github.com/i-Saibot/PawnMap/wiki/Map_Swap-%7C-RU)** - Меняет местами данные двух указанных ключей.
 * **[Map_ContainsKey](https://github.com/i-Saibot/PawnMap/wiki/Map_ContainsKey-%7C-RU)** - Проверяет наличие указанного ключа в мапе.
 * **[Map_GetKeyByIndex](https://github.com/i-Saibot/PawnMap/wiki/Map_GetKeyByIndex-%7C-RU)** - Позволяет получить значение ключа по его индексу.
 * **[mapfor](https://github.com/i-Saibot/PawnMap/wiki/mapfor-%7C-RU)** - Цикл для перебора ключей в мапе.
