@@ -1,6 +1,6 @@
 <br></br>
 ```pawn
-native Map_GetIdStringKey(PawnMap:mapid, const key[]);
+native Map_GetIdByStringKey(PawnMap:mapid, const key[]);
 ```
 <br></br>
 > Находит и возвращает целочисленный идентификатор (ID) существующего строкового ключа в мапе.
