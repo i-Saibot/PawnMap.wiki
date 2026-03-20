@@ -9,15 +9,15 @@ native bool:Map_SortByKey(PawnMap:mapid, PawnMapSortOrder:order);
 Параметры:
 | Тип данных | Параметр | Описание |
 | :--- | :--- | :--- |
-| PawnMap | mapid | Идентификатор мапы. |
-| PawnMapSortOrder | order | Порядок сортировки (SORT_ASC или SORT_DESC). |
+| `PawnMap` | `mapid` | Идентификатор мапы. |
+| `PawnMapSortOrder` | `order` | Порядок сортировки (SORT_ASC или SORT_DESC). |
 
 <br></br>
 Возвращаемое значение:
 | Тип данных | Значение | Описание |
 | :--- | :--- | :--- |
-| bool | true | Мапа успешно отсортирована. |
-| bool | false | Ошибка (неверный mapid). |
+| `bool` | `true` | Мапа успешно отсортирована. |
+| `bool` | `false` | Ошибка (неверный mapid). |
 
 <br></br>
 Пример:
