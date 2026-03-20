@@ -29,7 +29,7 @@ public OnGameModeInit()
     new PawnMap:mapid = Map_Create();
 
     // Пытаемся получить ID ключа по строке
-    new keyid = Map_GetIdStringKey(mapid, "Deagle");
+    new keyid = Map_GetIdByStringKey(mapid, "Deagle");
 
     if (keyid != INVALID_MAP_KEY_ID)
     {
