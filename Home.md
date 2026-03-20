@@ -22,3 +22,7 @@ Language: **English** | [Русский](Home-RU)
 * **[Map_SortByField](https://github.com/i-Saibot/PawnMap/wiki/Map_SortByField-%7C-ENG)** - Sorts map entries based on field values from an enum.
 * **[Map_SetString](https://github.com/i-Saibot/PawnMap/wiki/Map_SetString-%7C-ENG)** - Helper function for safely writing a string into an array.
 * **[mapfor](https://github.com/i-Saibot/PawnMap/wiki/mapfor-%7C-ENG)** - A loop macro for iterating through keys in a map.
+* **[Map_StringKeyToIntor](https://github.com/i-Saibot/PawnMap/wiki/Map_StringKeyToInt-%7C-ENG)** - Converts a string key into an integer for the map.
+* **[Map_GetIdByStringKey](https://github.com/i-Saibot/PawnMap/wiki/Map_GetIdStringKey-%7C-ENG)** - Finds and returns the integer (ID) of an existing string key in the map.
+* **[Map_ContainsStringKey](https://github.com/i-Saibot/PawnMap/wiki/Map_ContainsStringKey-%7C-ENG)** - Checks whether the map contains an entry with the specified string key.
+* **[Map_GetStringById](https://github.com/i-Saibot/PawnMap/wiki/Map_GetStringById-%7C-ENG)** - Retrieves the string name of a key by its numeric identifier (ID).
