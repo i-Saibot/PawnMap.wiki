@@ -8,8 +8,8 @@ Language: [English](Home) | **Русский**
 * **[Map_Clear](https://github.com/i-Saibot/PawnMap/wiki/Map_Clear-%7C-RU)** - Полностью очищает мапу.
 * **[Map_Clone](https://github.com/i-Saibot/PawnMap/wiki/Map_Clone-%7C-RU)** - Создает полную копию существующей мапы.
 * **[Map_Merge](https://github.com/i-Saibot/PawnMap/wiki/Map_Merge-%7C-RU)** - Объединяет две мапы.
-* **[Map_Set](https://github.com/i-Saibot/PawnMap/wiki/Map_SetValues-%7C-RU)** - Устанавливает набор значений для указанного ключа.
-* **[Map_Get](https://github.com/i-Saibot/PawnMap/wiki/Map_GetValues-%7C-RU)** - Извлекает все данные, хранящиеся под указанным ключом.
+* **[Map_Set](https://github.com/i-Saibot/PawnMap/wiki/Map_Set-%7C-RU)** - Устанавливает набор значений для указанного ключа.
+* **[Map_Get](https://github.com/i-Saibot/PawnMap/wiki/Map_Get-%7C-RU)** - Извлекает все данные, хранящиеся под указанным ключом.
 * **[Map_RemoveKey](https://github.com/i-Saibot/PawnMap/wiki/Map_RemoveKey-%7C-RU)** - Удаляет указанный ключ.
 * **[Map_SafeRemoveKey](https://github.com/i-Saibot/PawnMap/wiki/Map_SafeRemoveKey%7C-RU)** - Безопасно удаляет указанный ключ в цикле.
 * **[Map_RenameKey](https://github.com/i-Saibot/PawnMap/wiki/Map_RenameKey-%7C-RU)** - Изменяет идентификатор существующего ключа на новый.
