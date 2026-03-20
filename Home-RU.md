@@ -23,7 +23,6 @@ Language: [English](Home) | **Русский**
 * **[Map_SetString](https://github.com/i-Saibot/PawnMap/wiki/Map_SetString-%7C-RU)** - Вспомогательная функция для безопасной записи строки в массив.
 * **[mapfor](https://github.com/i-Saibot/PawnMap/wiki/mapfor-%7C-RU)** - Цикл для перебора ключей в мапе.
 * **[Map_StringKeyToIntor](https://github.com/i-Saibot/PawnMap/wiki/Map_StringKeyToInt-%7C-RU)** - Преобразует строковый ключ в int для мапы.
-* **[Map_GetIdByStringKey](https://github.com/i-Saibot/PawnMap/wiki/Map_GetIdStringKey-%7C-RU)** - Находит и возвращает целочисленный (ID) существующего строкового ключа в мапе
-
-
+* **[Map_GetIdByStringKey](https://github.com/i-Saibot/PawnMap/wiki/Map_GetIdStringKey-%7C-RU)** - Находит и возвращает целочисленный (ID) существующего строкового ключа в мапе.
+* **[Map_ContainsStringKey](https://github.com/i-Saibot/PawnMap/wiki/Map_ContainsStringKey-%7C-RU)** - Проверяет, существует ли в мапе запись с указанным строковым ключом.
 
