@@ -22,5 +22,5 @@ Language: [English](Home) | **Русский**
 * **[Map_SortByField](https://github.com/i-Saibot/PawnMap/wiki/Map_SortByField-%7C-RU)** - Сортирует записи в мапе на основе значений поля из enum.
 * **[Map_SetString](https://github.com/i-Saibot/PawnMap/wiki/Map_SetString-%7C-RU)** - Вспомогательная функция для безопасной записи строки в массив.
 * **[mapfor](https://github.com/i-Saibot/PawnMap/wiki/mapfor-%7C-RU)** - Цикл для перебора ключей в мапе.
-* **[Map_StringKeyToIntor](https://github.com/i-Saibot/PawnMap/wiki/Map_StringKeyToInt-%7C-RU)** - Цикл для перебора ключей в мапе.
+* **[Map_StringKeyToIntor](https://github.com/i-Saibot/PawnMap/wiki/Map_StringKeyToInt-%7C-RU)** - Преобразует строковый ключ в int для мапы.
 
