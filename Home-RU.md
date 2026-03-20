@@ -19,4 +19,5 @@ Language: [English](Home) | **Русский**
 * **[Map_GetKeyCount](https://github.com/i-Saibot/PawnMap/wiki/Map_GetKeyCount-%7C-RU)** - Позволяет получить кол-во ключей в мапе.
 * **[Map_FindKeyByField](https://github.com/i-Saibot/PawnMap/wiki/Map_FindKeyByField-%7C-RU)** - Поиск ключа по значению.
 * **[Map_SortByKey](https://github.com/i-Saibot/PawnMap/wiki/Map_SortByKey-%7C-RU)** - Сортирует все ключи в мапе в зависимости от выбранного порядка.
+* **[Map_SortByField](https://github.com/i-Saibot/PawnMap/wiki/Map_SortByField-%7C-RU)** - Сортирует записи в мапе на основе значений поля из enum.
 * **[mapfor](https://github.com/i-Saibot/PawnMap/wiki/mapfor-%7C-RU)** - Цикл для перебора ключей в мапе.
