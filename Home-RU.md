@@ -25,4 +25,5 @@ Language: [English](Home) | **Русский**
 * **[Map_StringKeyToIntor](https://github.com/i-Saibot/PawnMap/wiki/Map_StringKeyToInt-%7C-RU)** - Преобразует строковый ключ в int для мапы.
 * **[Map_GetIdByStringKey](https://github.com/i-Saibot/PawnMap/wiki/Map_GetIdStringKey-%7C-RU)** - Находит и возвращает целочисленный (ID) существующего строкового ключа в мапе.
 * **[Map_ContainsStringKey](https://github.com/i-Saibot/PawnMap/wiki/Map_ContainsStringKey-%7C-RU)** - Проверяет, существует ли в мапе запись с указанным строковым ключом.
+* **[Map_GetStringById](https://github.com/i-Saibot/PawnMap/wiki/Map_GetStringById-%7C-RU)** - Получает строковое имя ключа по его числовому идентификатору (ID).
 
