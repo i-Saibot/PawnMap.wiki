@@ -17,5 +17,4 @@ Language: [English](Home) | **Русский**
 * **[Map_ContainsKey](https://github.com/i-Saibot/PawnMap/wiki/Map_ContainsKey-%7C-RU)** - Проверяет наличие указанного ключа в мапе.
 * **[Map_GetKeyByIndex](https://github.com/i-Saibot/PawnMap/wiki/Map_GetKeyByIndex-%7C-RU)** - Позволяет получить значение ключа по его индексу.
 * **[Map_GetKeyCount](https://github.com/i-Saibot/PawnMap/wiki/Map_GetKeyCount-%7C-RU)** - Позволяет получить значение ключа по его индексу.
-
 * **[mapfor](https://github.com/i-Saibot/PawnMap/wiki/mapfor-%7C-RU)** - Цикл для перебора ключей в мапе.
