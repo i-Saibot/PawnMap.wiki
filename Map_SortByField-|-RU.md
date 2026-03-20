@@ -33,9 +33,9 @@ native bool:Map_SortByField(PawnMap:mapid, offset, PawnMapSortOrder:order, PawnM
 ```pawn
 enum inventory_struct
 {
-    inv_ItemId,     // Целое число (int)
-    inv_Price,      // Дробное число (float)
-    inv_Name[32]    // Строка (string)
+    ItemId,     // Целое число (int) MAP_TYPE_INT
+    Price,      // Дробное число (float) MAP_TYPE_FLOAT
+    Name[32]    // Строка (string) MAP_TYPE_STRING
 }
 
 
@@ -44,12 +44,12 @@ public OnGameModeInit()
     new PawnMap:mapid = Map_Create();
 
     // 1. Сортировка по ID предмета (INT) - тип можно не указывать
-    Map_SortByField(mapid, inv_ItemId, SORT_ASC);
+    Map_SortByField(mapid, inventory_struct:ItemId, SORT_ASC);
 
     // 2. Сортировка по цене (FLOAT) - тип УКАЗЫВАЕМ ОБЯЗАТЕЛЬНО
-    Map_SortByField(mapid, inv_Price, SORT_DESC, MAP_TYPE_FLOAT);
+    Map_SortByField(mapid, inventory_struct:Price, SORT_DESC, MAP_TYPE_FLOAT);
 
     // 3. Сортировка по названию (STRING) - тип УКАЗЫВАЕМ ОБЯЗАТЕЛЬНО
-    Map_SortByField(mapid, inv_Name, SORT_ASC, MAP_TYPE_STRING);
+    Map_SortByField(mapid, inventory_struct:Name, SORT_ASC, MAP_TYPE_STRING);
 }
 ```
