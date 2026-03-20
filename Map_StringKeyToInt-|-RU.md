@@ -46,6 +46,7 @@ public OnGameModeInit()
 
         // Теперь мы можем использовать keyid вместо строки в других функциях
         Map_Set(mapid, keyid, data);
+
         printf("Строка успешно преобразована в ID: %d", keyid);
     }
 }
