@@ -31,7 +31,7 @@ public OnGameModeInit()
     // ...
 
     // Сортируем ключи по возрастанию (1-2-3...)
-    // SORT_ASC = 1, // По возрастанию (1, 2, 3...)
+    // SORT_ASC      // По возрастанию (1, 2, 3...)
     // SORT_DESC     // По убыванию (9, 8, 7...)
 
     Map_SortByKey(mapid, SORT_ASC);
