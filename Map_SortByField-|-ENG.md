@@ -11,7 +11,7 @@ Parameters:
 | :--- | :--- | :--- |
 | `PawnMap` | `mapid` | The identifier of the map. |
 | `AnyTag` | `offset` | The field offset within the structure (the field name from the enum). |
-| `PawnMapSortOrder` | `order` | Sorting order (SORT_ASC or SORT_DESC). |
+| `PawnMapSortOrder` | `order` | Sorting order (MAP_SORT_ASC or MAP_SORT_DESC). |
 | `PawnMapType` | `typeid` | Data type of the field (MAP_TYPE_INT, MAP_TYPE_FLOAT, or MAP_TYPE_STRING). |
 
 <br></br>
@@ -43,12 +43,12 @@ public OnGameModeInit()
     new PawnMap:mapid = Map_Create();
 
     // 1. Sorting by Item ID (INT) - type can be omitted
-    Map_SortByField(mapid, inventory_struct:ItemId, SORT_ASC);
+    Map_SortByField(mapid, inventory_struct:ItemId, MAP_SORT_ASC);
 
     // 2. Sorting by Price (FLOAT) - type MUST be specified
-    Map_SortByField(mapid, inventory_struct:Price, SORT_DESC, MAP_TYPE_FLOAT);
+    Map_SortByField(mapid, inventory_struct:Price, MAP_SORT_DESC, MAP_TYPE_FLOAT);
 
     // 3. Sorting by Name (STRING) - type MUST be specified
-    Map_SortByField(mapid, inventory_struct:Name, SORT_ASC, MAP_TYPE_STRING);
+    Map_SortByField(mapid, inventory_struct:Name, MAP_SORT_ASC, MAP_TYPE_STRING);
 }
 ```
