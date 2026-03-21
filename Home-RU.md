@@ -1,5 +1,6 @@
+---
 #### Language: [English](Home) | **Русский**
-
+---
 > ### PawnMap
 
 * **[Map_Create](https://github.com/i-Saibot/PawnMap/wiki/Map_Create-%7C-RU)** - Создает новый экземпляр мапы.
