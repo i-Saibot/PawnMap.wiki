@@ -10,7 +10,7 @@ native bool:Map_SortByKey(PawnMap:mapid, PawnMapSortOrder:order);
 | Тип данных | Параметр | Описание |
 | :--- | :--- | :--- |
 | `PawnMap` | `mapid` | Идентификатор мапы. |
-| `PawnMapSortOrder` | `order` | Порядок сортировки (SORT_ASC или SORT_DESC). |
+| `PawnMapSortOrder` | `order` | Порядок сортировки (MAP_SORT_ASC или MAP_SORT_DESC). |
 
 <br></br>
 Возвращаемое значение:
@@ -31,10 +31,10 @@ public OnGameModeInit()
     // ...
 
     // Сортируем ключи по возрастанию (1-2-3...)
-    // SORT_ASC      // По возрастанию (1, 2, 3...)
-    // SORT_DESC     // По убыванию (9, 8, 7...)
+    // MAP_SORT_ASC      // По возрастанию (1, 2, 3...)
+    // MAP_SORT_DESC     // По убыванию (9, 8, 7...)
 
-    Map_SortByKey(mapid, SORT_ASC);
+    Map_SortByKey(mapid, MAP_SORT_ASC);
     printf("Ключи в мапе теперь идут по порядку от меньшего к большему.");
 }
 ```
