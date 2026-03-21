@@ -1,4 +1,4 @@
-Language: **English** | [Русский](Home-RU)
+### Language: **English** | [Русский](Home-RU)
 
 # PawnMap
 
