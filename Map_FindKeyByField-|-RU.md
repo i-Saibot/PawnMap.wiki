@@ -1,10 +1,10 @@
 <br></br>
 ```pawn
-native Map_FindKeyByField(PawnMap:mapid, AnyTag:offset, {Float, _}:...);
+native Map_FindKeyByField(PawnMap:mapid, AnyTag:offset, PawnMapType:type, {Float, _}:...);
 ```
 
 <br></br>
-> Выполняет поиск первого ключа, в котором значение указанного поля совпадает с искомым.
+> Выполняет поиск первого ключа, в котором значение указанного поля совпадает с искомым, учитывая тип данных.
 
 <br></br>
 Параметры:
@@ -12,6 +12,7 @@ native Map_FindKeyByField(PawnMap:mapid, AnyTag:offset, {Float, _}:...);
 | :--- | :--- | :--- |
 | `PawnMap` | `mapid` | Идентификатор мапы. |
 | `AnyTag` | `offset` | Смещение поля в структуре (название поля из enum). |
+| `PawnMapType` | `type` | Тип данных поля (MAP_TYPE_INT, MAP_TYPE_FLOAT и MAP_TYPE_STRING). |
 | `variant` | `value` | Значение для поиска (поддерживает int и Float). |
 
 <br></br>
@@ -27,7 +28,7 @@ native Map_FindKeyByField(PawnMap:mapid, AnyTag:offset, {Float, _}:...);
 enum item_struct
 {
     Itemid,
-    Price,
+    Float:Price,
     Name[32]
 }
 
@@ -35,16 +36,12 @@ public OnGameModeInit()
 {
     new PawnMap:mapid = Map_Create();
 
-    // Поиск ключа, где в поле Itemid записано значение 500
-    new found_key = Map_FindKeyByField(mapid, item_struct:Itemid, 500);
+    // Поиск ключа, где в поле Itemid (целое число) записано 500
+    new found_key = Map_FindKeyByField(mapid, item_struct:Itemid, MAP_TYPE_INT, 500);
 
     if (found_key != INVALID_MAP_KEY_ID)
     {
         printf("Предмет с ID 500 найден в ключе: %d", found_key);
-    }
-    else
-    {
-        printf("Предмет не найден.");
     }
 }
 ```
