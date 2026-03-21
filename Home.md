@@ -26,3 +26,9 @@
 * **[Map_GetIdByStringKey](https://github.com/i-Saibot/PawnMap/wiki/Map_GetIdByStringKey%7C-ENG)** - Finds and returns the integer (ID) of an existing string key in the map.
 * **[Map_ContainsStringKey](https://github.com/i-Saibot/PawnMap/wiki/Map_ContainsStringKey-%7C-ENG)** - Checks whether the map contains an entry with the specified string key.
 * **[Map_GetStringById](https://github.com/i-Saibot/PawnMap/wiki/Map_GetStringById-%7C-ENG)** - Retrieves the string name of a key by its numeric identifier (ID).
+
+<br></br>
+
+> Examples:
+* **[Dm Zone](https://github.com/i-Saibot/PawnMap/wiki/DM-Zone-%7C-ENG)** 
+* **[Inventory](https://github.com/i-Saibot/PawnMap/wiki/Inventory-%7C-ENG)** 
