@@ -10,7 +10,7 @@ Parameters:
 | Data Type | Parameter | Description |
 | :--- | :--- | :--- |
 | `PawnMap` | `mapid` | The identifier of the map. |
-| `PawnMapSortOrder` | `order` | Sorting order (SORT_ASC or SORT_DESC). |
+| `PawnMapSortOrder` | `order` | Sorting order (MAP_SORT_ASC or MAP_SORT_DESC). |
 
 <br></br>
 Return Values:
@@ -31,10 +31,10 @@ public OnGameModeInit()
     // ...
 
     // Sort keys in ascending order (1-2-3...)
-    // SORT_ASC      // Ascending (1, 2, 3...)
-    // SORT_DESC     // Descending (9, 8, 7...)
+    // MAP_SORT_ASC      // Ascending (1, 2, 3...)
+    // MAP_SORT_DESC     // Descending (9, 8, 7...)
 
-    Map_SortByKey(mapid, SORT_ASC);
+    Map_SortByKey(mapid, MAP_SORT_ASC);
     printf("Keys in the map are now ordered from smallest to largest.");
 }
 ```
