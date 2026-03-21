@@ -91,8 +91,7 @@ stock RemoveInventoryItems(playerid, itemid)
         SendClientMessage(playerid, -1, "Ошибка: предмет не найден.");
         return 0;
     }
-
-    Map_RemoveKey(mapid, slotid); // Добавлен mapid в аргументы
+    Map_RemoveKey(mapid, slotid);
     SendClientMessage(playerid, -1, "Предмет удален.");
     return 1;
 }
@@ -142,12 +141,12 @@ stock SwapInventoryItems(playerid, slot_1, slot_2) // Исправлено на�
 stock ShowInventory(playerid)
 {
     new PawnMap:mapid = MapInventory[playerid];
-    new string[1024]; // Увеличен размер для списка предметов
+    new string[1024];
     
     mapfor(mapid, slotid)
     {
         static data[e_inventory];
-        Map_Get(mapid, slotid, data); // Исправлено: используем slotid
+        Map_Get(mapid, slotid, data);
 
         format(string, sizeof(string),
             "%s№%d\t%s\tКол-во: %d\n",
