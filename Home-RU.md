@@ -27,3 +27,9 @@
 * **[Map_ContainsStringKey](https://github.com/i-Saibot/PawnMap/wiki/Map_ContainsStringKey-%7C-RU)** - Проверяет, существует ли в мапе запись с указанным строковым ключом.
 * **[Map_GetStringById](https://github.com/i-Saibot/PawnMap/wiki/Map_GetStringById-%7C-RU)** - Получает строковое имя ключа по его числовому идентификатору (ID).
 
+<br></br>
+
+> Примеры:
+* **[Dm Zone](https://github.com/i-Saibot/PawnMap/wiki/DM-Zone-%7C-RU)** 
+
+
