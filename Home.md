@@ -1,8 +1,6 @@
-### Language: **English** | [Русский](Home-RU)
+#### Language: **English** | [Русский](Home-RU)
 
-<br></br>
-<br></br>
-# PawnMap
+## PawnMap
 
 * **[Map_Create](https://github.com/i-Saibot/PawnMap/wiki/Map_Create-%7C-ENG)** - Creates a new map instance.
 * **[Map_Destroy](https://github.com/i-Saibot/PawnMap/wiki/Map_Destroy-%7C-ENG)** - Deletes a map instance.
