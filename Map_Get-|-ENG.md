@@ -60,3 +60,25 @@ public OnGameModeInit()
             keyid, read_data[Amount], read_data[Strength], read_data[Description]);
     }
 }
+```
+<br></br>
+Example of how to update data within a map
+
+```pawn
+public OnGameModeInit()
+{
+    new PawnMap:mapid = Map_Create();
+    new keyid = 0; // Key for reading and writing
+
+    static data[weapons_struct];
+
+    // Retrieve existing data
+    Map_Get(mapid, keyid, data);
+
+    // Increment the value
+    data[Amount] += 150; 
+
+    // Update the entry in the map
+    Map_Set(mapid, keyid, data); 
+}
+```
