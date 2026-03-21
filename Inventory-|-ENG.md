@@ -164,7 +164,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
     if (dialogid == 1000)
     {
-        if (!response) return 1;
+        if (!response) return 0;
 
         new slotid = listitem;
         new PawnMap:mapid = MapInventory[playerid];
