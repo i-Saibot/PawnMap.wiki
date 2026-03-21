@@ -31,5 +31,7 @@
 
 > Примеры:
 * **[Dm Zone](https://github.com/i-Saibot/PawnMap/wiki/DM-Zone-%7C-RU)** 
+* **[Inventory](https://github.com/i-Saibot/PawnMap/wiki/Inventory-%7C-RU)** 
+
 
 
