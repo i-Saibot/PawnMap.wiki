@@ -11,7 +11,7 @@ native bool:Map_SortByField(PawnMap:mapid, offset, PawnMapSortOrder:order, PawnM
 | :--- | :--- | :--- |
 | `PawnMap` | `mapid` | Идентификатор мапы. |
 | `AnyTag` | `offset` | Смещение поля в структуре (название поля из enum). |
-| `PawnMapSortOrder` | `order` | Порядок сортировки (SORT_ASC или SORT_DESC). |
+| `PawnMapSortOrder` | `order` | Порядок сортировки (MAP_SORT_ASC или MAP_SORT_DESC). |
 | `PawnMapType` | `typeid` | Тип данных в поле (MAP_TYPE_INT, MAP_TYPE_FLOAT или MAP_TYPE_STRING). |
 
 <br></br>
@@ -44,12 +44,12 @@ public OnGameModeInit()
     new PawnMap:mapid = Map_Create();
 
     // 1. Сортировка по ID предмета (INT) - тип можно не указывать
-    Map_SortByField(mapid, inventory_struct:ItemId, SORT_ASC);
+    Map_SortByField(mapid, inventory_struct:ItemId, MAP_SORT_ASC);
 
     // 2. Сортировка по цене (FLOAT) - тип УКАЗЫВАЕМ ОБЯЗАТЕЛЬНО
-    Map_SortByField(mapid, inventory_struct:Price, SORT_DESC, MAP_TYPE_FLOAT);
+    Map_SortByField(mapid, inventory_struct:Price, MAP_SORT_DESC, MAP_TYPE_FLOAT);
 
     // 3. Сортировка по названию (STRING) - тип УКАЗЫВАЕМ ОБЯЗАТЕЛЬНО
-    Map_SortByField(mapid, inventory_struct:Name, SORT_ASC, MAP_TYPE_STRING);
+    Map_SortByField(mapid, inventory_struct:Name, MAP_SORT_ASC, MAP_TYPE_STRING);
 }
 ```
