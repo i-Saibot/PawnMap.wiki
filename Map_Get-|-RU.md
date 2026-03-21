@@ -60,9 +60,11 @@ public OnGameModeInit()
 
     printf("ID: %d | Кол-во: %d | Состояние: %.2f | Описание: %s", keyid, read_data[Amount], read_data[Strength], read_data[Description]);
 }
+```
+<br></br>
+Пример: если нам нужно обновить данные в мапе 
 
-// Пример если нам нужно обновить данные в мапе 
-
+```pawn
 public OnGameModeInit()
 {
     new PawnMap:mapid = Map_Create();
@@ -76,3 +78,4 @@ public OnGameModeInit()
 
     Map_Set(mapid, keyid, data); // Обновляем
 }
+```
