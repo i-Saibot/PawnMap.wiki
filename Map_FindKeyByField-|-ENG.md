@@ -1,10 +1,10 @@
 <br></br>
 ```pawn
-native Map_FindKeyByField(PawnMap:mapid, AnyTag:offset, {Float, _}:...);
+native Map_FindKeyByField(PawnMap:mapid, AnyTag:offset, PawnMapType:type, {Float, _}:...);
 ```
 
 <br></br>
-> Searches for the first key where the value of the specified field matches the target value.
+> Searches for the first key where the value of the specified field matches the target value, based on the provided data type.
 
 <br></br>
 Parameters:
@@ -12,6 +12,7 @@ Parameters:
 | :--- | :--- | :--- |
 | `PawnMa` | `mapid` | The identifier of the map. |
 | `AnyTag` | `offset` | The field offset within the structure (the field name from the enum). |
+| `PawnMapType` | `type` | The data type of the field (MAP_TYPE_INT, MAP_TYPE_FLOAT, MAP_TYPE_STRING). |
 | `variant` | `value` | The value to search for (supports both int and Float). |
 
 <br></br>
@@ -27,7 +28,7 @@ Example:
 enum item_struct
 {
     Itemid,
-    Price,
+    Float:Price,
     Name[32]
 }
 
@@ -35,10 +36,8 @@ public OnGameModeInit()
 {
     new PawnMap:mapid = Map_Create();
 
-    // Adding data for context (omitted in your original snippet)
-    
-    // Search for a key where the 'Itemid' field is set to 500
-    new found_key = Map_FindKeyByField(mapid, item_struct:Itemid, 500);
+    // Search for a key where the 'Itemid' field (integer) is set to 500
+    new found_key = Map_FindKeyByField(mapid, item_struct:Itemid, MAP_TYPE_INT, 500);
 
     if (found_key != INVALID_MAP_KEY_ID)
     {
