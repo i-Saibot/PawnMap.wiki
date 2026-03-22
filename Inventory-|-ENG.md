@@ -73,7 +73,7 @@ stock GiveInventoryItems(playerid, itemid, amount, const name[])
 
         data[Item] = itemid;
         data[Amount] = amount; 
-        format(data[Name], 24, name); // Use format to write the string into the array
+        Map_SetString(data[Name], name);
 
         Map_Set(mapid, free_slotid, data);
     }
@@ -106,7 +106,6 @@ stock UseInventoryItems(playerid, itemid, amount)
         SendClientMessage(playerid, -1, "Error: Item not found.");
         return 0;
     }
-
     static data[e_inventory];
     Map_Get(mapid, slotid, data); 
 
