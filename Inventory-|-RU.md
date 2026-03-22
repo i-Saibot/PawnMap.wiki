@@ -72,8 +72,8 @@ stock GiveInventoryItems(playerid, itemid, amount, const name[])
         }
 
         data[Item] = itemid;
-        data[Amount] = amount; // Исправлено: присваиваем amount, а не itemid
-        format(data[Name], 24, name); // Используем format для записи строки в массив
+        data[Amount] = amount;
+        Map_SetString(data[Name], name);
 
         Map_Set(mapid, free_slotid, data);
     }
