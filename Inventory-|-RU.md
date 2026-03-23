@@ -108,7 +108,7 @@ stock UseInventoryItems(playerid, itemid, amount)
     }
 
     static data[e_inventory];
-    Map_Get(mapid, slotid, data); // Исправлено: используем slotid вместо free_slotid
+    Map_Get(mapid, slotid, data);
 
     data[Amount] -= amount;
 
@@ -123,7 +123,7 @@ stock UseInventoryItems(playerid, itemid, amount)
     return 1;
 }
 
-stock SwapInventoryItems(playerid, slot_1, slot_2) // Исправлено название и добавлен playerid
+stock SwapInventoryItems(playerid, slot_1, slot_2)
 {
     new PawnMap:mapid = MapInventory[playerid];
 
