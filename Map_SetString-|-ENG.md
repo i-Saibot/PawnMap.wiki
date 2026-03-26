@@ -22,9 +22,10 @@ Return Values:
 | `bool` | `false` | Error: Empty source or incorrect size. |
 
 <br></br>
-
-⚠️
-> This function does not require a mapid as it works directly with arrays. It is ideal for filling string fields before saving them to a map via Map_Set.
+> [!NOTE]
+> This function does not require a mapid as it works directly with arrays.
+>
+> It is ideal for filling string fields before saving them to a map via Map_Set.
 
 <br></br>
 Example:
