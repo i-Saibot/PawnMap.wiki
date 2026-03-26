@@ -1,9 +1,10 @@
 <br></br>
 
+> [!NOTE]
 > Imagine we need to create a DM arena where we will record the number of kills, deaths, and damage dealt. At the end of the round, we need to sort the list, display the data, and clear the map for the next round.
 
 <br></br>
-
+> [!NOTE]
 > In this map, we use playerid as the key.
 
 ```pawn
