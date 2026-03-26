@@ -1,9 +1,10 @@
 <br></br>
 
+> [!NOTE]
 > Imagine we need to implement a simple inventory with a basic set of functions. In this architecture, we use the Slot ID as the unique key (Key) and the item structure as the value (Value). This allows for efficient cell management, item movement, and quick checks for bag capacity.
 
 <br></br>
-
+> [!NOTE]
 > In this system, we use the slot ID as the Key and the item structure as the Value.
 
 ```pawn
