@@ -26,10 +26,10 @@ Return Values:
 | `bool` | `false` | Error: Invalid mapid provided. |
 
 <br></br>
-⚠️
-
->To work with Map_Set, you need to create an enum that will serve as the structure for the array.
-The name of the enum must always start with a lowercase letter.
+> [!CAUTION]
+> To work with Map_Set, you need to create an enum that will serve as the structure for the array.
+>
+> The name of the enum must always start with a `lowercase letter`.
 
 <br></br>
 Example:
