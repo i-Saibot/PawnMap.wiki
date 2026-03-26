@@ -21,7 +21,9 @@ Return Values:
 | `bool` | `true` | Success: Data successfully read and written to the variables. |
 | `bool` | `false` | Error: Invalid mapid or key not found. |
 
-<br> ⚠️ The name of the enum must always start with a lowercase letter.</br>
+<br></br>
+> [!CAUTION]
+> The name of the enum must always start with a lowercase letter.
 
 <br></br>
 
