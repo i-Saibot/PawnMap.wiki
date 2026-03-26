@@ -50,9 +50,7 @@ public OnPlayerConnect(playerid)
 ```
 
 <br></br>
-💡 Important Note:
-```
-Changes made to the cloned map do not affect the original.
-These are two independent structures in memory.
-Don't forget to delete the clone using Map_Destroy when it is no longer needed!
-```
+> [!IMPORTANT]
+> These are two independent structures in memory.
+>
+> Don't forget to delete the clone using Map_Destroy when it is no longer needed!
