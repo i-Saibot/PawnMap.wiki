@@ -19,7 +19,10 @@ Return Values:
 | `bool` | `true` | Success: The key was found and successfully removed. |
 | `bool` | `false` | Error: Invalid mapid or the key does not exist. |
 
-⚠️ Note: Map_SafeRemoveKey should only be used inside a mapfor loop. For removing keys in regular code, use the standard Map_RemoveKey function.
+> [!IMPORTANT]
+> Map_SafeRemoveKey should only be used inside a mapfor loop.
+>
+> For removing keys in regular code, use the standard Map_RemoveKey function.
 
 <br></br>
 Example:
