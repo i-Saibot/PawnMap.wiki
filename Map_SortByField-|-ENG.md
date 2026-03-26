@@ -22,10 +22,12 @@ Return Values:
 | `bool` | `false` | Error: Invalid mapid or out of bounds. |
 
 <br></br>
-⚠️
->The typeid parameter defaults to MAP_TYPE_INT.
-If you are sorting by an integer field, you can omit this parameter.
-For fields containing fractional numbers (Float) or strings, specifying the type is mandatory.
+> [!IMPORTANT]
+> The typeid parameter defaults to MAP_TYPE_INT.
+>
+> If you are sorting by an integer field, you can omit this parameter.
+>
+> For fields containing fractional numbers (Float) or strings, specifying the type is mandatory.
 
 <br></br>
 Example:
