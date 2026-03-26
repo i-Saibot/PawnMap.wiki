@@ -36,7 +36,9 @@ if (Map_Clear(MyFirstMap))
 
 <br></br>
 
-💡 В чем разница между Clear и Destroy?
+> [!NOTE]
+> В чем разница между Clear и Destroy?
 
-    Map_Clear: Мапа становится пустой (Map_GetKeyCount вернет 0), но Map_IsValid по-прежнему будет возвращать true
-    Map_Destroy: Мапа полностью удаляется из памяти. Map_IsValid будет возвращать false
+> Map_Clear: Мапа становится пустой (Map_GetKeyCount вернет 0), но Map_IsValid по-прежнему будет возвращать true
+
+> Map_Destroy: Мапа полностью удаляется из памяти. Map_IsValid будет возвращать false
