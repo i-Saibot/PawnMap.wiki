@@ -1,6 +1,6 @@
 <br></br>
 ```pawn
-native bool:Map_Get(PawnMap:mapid, key, const AnyTag:data_array[], size = sizeof(data_array));
+native bool:Map_Get(PawnMap:mapid, key, AnyTag:data_array[], const size = sizeof(data_array));
 ```
 <br></br>
 > Retrieves the data stored under the specified key in the map and writes it into the passed array.
