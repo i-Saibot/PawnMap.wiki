@@ -2,9 +2,6 @@
 #### Language: [English](Home) | **Русский**
 ---
 
----
-#### Language: [English](Home) | **Русский**
----
 * **[SE_SetLanguage](https://github.com/i-Saibot/SmartEvents/wiki/SE_SetLanguage-%7C-RU)** - Устанавливает язык для сообщений.
 * **[SE_AddEvent](https://github.com/i-Saibot/SmartEvents/wiki/SE_AddEvent-%7C-RU)** - Регистрирует новый тип события в плагине.
 * **[SE_OnPlayerLogin](https://github.com/i-Saibot/SmartEvents/wiki/SE_OnPlayerLogin-%7C-RU)** - Вызвать после авторизации игрока.
