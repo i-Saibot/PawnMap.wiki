@@ -29,4 +29,3 @@
 > Examples:
 * **[Dm Zone](https://github.com/i-Saibot/PawnMap/wiki/DM-Zone-%7C-ENG)** 
 * **[Inventory](https://github.com/i-Saibot/PawnMap/wiki/Inventory-%7C-ENG)** 
-переведи на ру и - ENG замени на -RU
