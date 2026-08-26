@@ -17,6 +17,7 @@ enum e_inventory
     Name[24]
 }
 new PawnMap:MapInventory[MAX_PLAYERS] = {INVALID_MAP_ID, ...};
+new gInventoryDialogMapKey[MAX_PLAYERS][INVENTORY_MAX_SLOTS];
 
 public OnPlayerConnect(playerid)
 {
@@ -142,7 +143,8 @@ stock ShowInventory(playerid)
 {
     new PawnMap:mapid = MapInventory[playerid];
     new string[1024];
-    
+    new index;
+
     mapfor(mapid, slotid)
     {
         static data[e_inventory];
@@ -155,6 +157,7 @@ stock ShowInventory(playerid)
             data[Name],
             data[Amount]
         );
+        gInventoryDialogMapKey[playerid][index++] = slotid;
     }
     ShowPlayerDialog(playerid, 1000, DIALOG_STYLE_LIST, "Inventory", string, "Select", "Close");
     return 1;
@@ -166,7 +169,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
     {
         if (!response) return 0;
 
-        new slotid = listitem;
+        new slotid = gInventoryDialogMapKey[playerid][listitem];
         new PawnMap:mapid = MapInventory[playerid];
 
         static data[e_inventory];
